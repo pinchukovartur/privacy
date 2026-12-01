@@ -5,6 +5,7 @@ Privacy policies for all apps, published via GitHub Pages:
 
 | App | Package | URL |
 |---|---|---|
+| Отличник: учёба и тесты 1-11 | com.Pinchukov.Quetz | https://pinchukovartur.github.io/privacy/quetz/ |
 | Викторина: Мозговой Штурм | com.Pinchukov.QuizWord | https://pinchukovartur.github.io/privacy/quizword/ |
 | MathPath | com.pinchukov.MathPath2 | https://pinchukovartur.github.io/privacy/mathpath/ |
 | SkyLog | com.Pinchukov.skylog | https://pinchukovartur.github.io/privacy/skylog/ |
