@@ -2,7 +2,7 @@
 
 _Last updated: 24 August 2026 · Applies to the Android app `com.pinchukov.MathPath2`_
 
-Published page: https://pinchukovartur.github.io/MathPath/privacy-policy.html
+Published page: https://pinchukovartur.github.io/privacy/mathpath/
 
 ---
 

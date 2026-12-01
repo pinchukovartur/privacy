@@ -9,6 +9,7 @@ Privacy policies for all apps, published via GitHub Pages:
 | MathPath | com.pinchukov.MathPath2 | https://pinchukovartur.github.io/privacy/mathpath/ |
 | SkyLog | com.Pinchukov.skylog | https://pinchukovartur.github.io/privacy/skylog/ |
 | Snowflakes | com.Pinchukov.Snowflake | https://pinchukovartur.github.io/privacy/snowflake/ |
+| Snowflakes (AppGallery) | com.Pinchukov.Snowflake | https://pinchukovartur.github.io/privacy/snowflake/huawei/ |
 | Бюджет | com.pinchukov.budget | https://pinchukovartur.github.io/privacy/budget/ |
 | SelfLog | com.pinchukovartur.selflog | https://pinchukovartur.github.io/privacy/selflog/ |
 | Успевайка (Супер-Я) | com.Pinchukov.ChildTracker | https://pinchukovartur.github.io/privacy/childtracker/ |

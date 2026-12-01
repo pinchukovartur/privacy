@@ -2,7 +2,7 @@
 
 _Last updated: 29 November 2026 · Applies to the Android app `com.Pinchukov.skylog`_
 
-Published page: https://pinchukovartur.github.io/SkyLog/privacy-policy.html
+Published page: https://pinchukovartur.github.io/privacy/skylog/
 
 ---
 
